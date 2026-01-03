@@ -1,0 +1,2 @@
+# Place your RT-DETR kettlebell model here as rtdetr_kettlebell.onnx
+# The app will fall back to wrist tracking if the model is not present.
